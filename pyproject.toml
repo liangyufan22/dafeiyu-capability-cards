@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dafeiyu-capability-cards"
+version = "0.1.0"
+description = "能力卡（SkillKit）：声明式 skill.json 校验、关键词匹配、场景过滤与提示词装配的独立实现"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+
+[tool.setuptools]
+py-modules = ["dafeiyu_capability_cards"]
